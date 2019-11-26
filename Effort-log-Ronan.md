@@ -1,0 +1,21 @@
+**17-11-2019**
+* Tried to host the Flask weather server on my Raspberry Pi as part of one of our goals for this week.
+  * Had trouble setting up uWSGI, couldn't figure out how to get it working with a Python module (Swagger codegen for Flask creates a module) instead of just Python files.
+  * May have to restructure the code to run without being ran as a module, or try something else.
+
+**20-11-2019**
+* After a few more hours of work, finally got the Flask weather server up and running on my Raspberry Pi. Used uWSGI and NGINX.
+  * Here is an example of a request you can make for weather data from Met Éireann's weather station in Athenry: http://ronanstuff.strangled.net:53269/Ronan-H/weather-api/1.0.0/historical/athenry/0
+* Spent a couple of hours working on a temperature system for the unity part of the project. Each room's temperature now approaches the outside temperature every second, depending on how many walls are exposed to the outside. Opening windows speeds up the temperature exchange for that room. Temperatures should equalize between rooms next.
+
+
+**21-11-2019**
+* Added another resource type to the swagger server: now you can get a specific hour of data from a WeatherHistory set (historical/athenry/0/**0** -> 1st DataPoint from Athenry's 1st set of data, for example). This should be useful later on when we want to stream live weather data from a real temperature sensor into the database, or straight into the game through the server.
+ * Ran into a strange issue while doing this: I tried to put the reference to the mongo database outside the resource handling functions (get_weather_history etc) so that Flask would connect to the mongo database only once when it started up, and not on every request. This worked when I ran the server using **python3 app.py**, but did not work when running through **uWSGI/NGINX**. It took me a while to figure out what was going on but I worked around this issue in the end by having a reference *mongo = None* outside the functions, and only initializing it inside the functions if it was None (effectively initializing it only once, on the first request).
+ * For future reference, generating new swagger codegen after making changes to the OpenAPI spec and reworking it back into the server code isn't too bad (in this case adding an extra function to user_controllers.py, and overwriting the swagger.yaml file), as long as nothing weird happens like what happened above.
+
+**25-11-2019**
+* Added temperature exchange between rooms. Did this by giving doors a reference to the rooms on either side, and then looping through all the doors in the simulation and exchanging the temperature between the two rooms (taking away heat from the warmer room and transferring it into the cooler room). This is similar to how each room's temperature approaches the temperature outside, except the outside temperature did not get affected.
+* This means that each room has a reference to all rooms connected to it, and each door has the same. Right now I'm not sure if the side of these connections matters. Should each room have a reference roomNorth, roomSouth, ..., or is an array of rooms OK? For now, the direction isn't needed, but maybe in the future when we might have rooms be modular, we may need the 4 references.
+* Similar to rooms transferring heat to the outside based on the number of exposed walls and whether the window is open or not, heat always transfers between rooms, but transfers faster if the door between them is open.
+* So now, you can walk around and open some windows and doors, and see the heat transfer around the house.
