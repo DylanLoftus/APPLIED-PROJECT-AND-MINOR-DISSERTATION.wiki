@@ -5,7 +5,7 @@
 
 **20-11-2019**
 * After a few more hours of work, finally got the Flask weather server up and running on my Raspberry Pi. Used uWSGI and NGINX.
-  * Here is an example of a request you can make for weather data from Met Éireann's weather station in Athenry: http://ronanstuff.strangled.net:53269/Ronan-H/weather-api/1.0.0/historical/athenry/0
+  * Here is an example of a request you can make for weather data from Met Éireann's weather station in Athenry: https://ronanstuff.strangled.net:53269/Ronan-H/weather-api/1.0.0/historical/athenry/0
 * Spent a couple of hours working on a temperature system for the unity part of the project. Each room's temperature now approaches the outside temperature every second, depending on how many walls are exposed to the outside. Opening windows speeds up the temperature exchange for that room. Temperatures should equalize between rooms next.
 
 
@@ -15,6 +15,7 @@
  * For future reference, generating new swagger codegen after making changes to the OpenAPI spec and reworking it back into the server code isn't too bad (in this case adding an extra function to user_controllers.py, and overwriting the swagger.yaml file), as long as nothing weird happens like what happened above.
 
 **25-11-2019**
+* Got a certificate from LetsEncrypt so that the weather server can run using HTTPS, so that the game works on Android when using Google Cardboard VR. We're still having issues with that though even after enabling HTTPS on the server.
 * Added temperature exchange between rooms. Did this by giving doors a reference to the rooms on either side, and then looping through all the doors in the simulation and exchanging the temperature between the two rooms (taking away heat from the warmer room and transferring it into the cooler room). This is similar to how each room's temperature approaches the temperature outside, except the outside temperature did not get affected.
 * This means that each room has a reference to all rooms connected to it, and each door has the same. Right now I'm not sure if the side of these connections matters. Should each room have a reference roomNorth, roomSouth, ..., or is an array of rooms OK? For now, the direction isn't needed, but maybe in the future when we might have rooms be modular, we may need the 4 references.
 * Similar to rooms transferring heat to the outside based on the number of exposed walls and whether the window is open or not, heat always transfers between rooms, but transfers faster if the door between them is open.
