@@ -6,4 +6,6 @@ As a user, I can...
 
 * **Interact with space heaters or radiators in a room**, so that **more heat can be introduced into the simulation**
 
+* **Check a thermometer in the simulation that represents a real life IoT temperature sensor**, so that **I can experience/interact with the temperature of the room I am physically in in real time**
+
 * **Reconfigure the layout of the house (placement of rooms, doors, windows, heaters, etc)**, so that **I can experiment with how different layouts/configurations affect the flow of temperature around the house**
