@@ -20,3 +20,15 @@
 * This means that each room has a reference to all rooms connected to it, and each door has the same. Right now I'm not sure if the side of these connections matters. Should each room have a reference roomNorth, roomSouth, ..., or is an array of rooms OK? For now, the direction isn't needed, but maybe in the future when we might have rooms be modular, we may need the 4 references.
 * Similar to rooms transferring heat to the outside based on the number of exposed walls and whether the window is open or not, heat always transfers between rooms, but transfers faster if the door between them is open.
 * So now, you can walk around and open some windows and doors, and see the heat transfer around the house.
+
+**28-11-2019**
+* Prepared for our demo at DXC by switching to a more interesting weather dataset and adjusting the temperature colour gradient of the floors. (not much work in this)
+
+**1-12-2019**
+* [Wrote some user stories](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/wiki/User-story-ideas) for the project, recommended by Indy (DXC). These may not end up being directly used in the project, but it's a start for figuring out how they're used.
+* Created two Github issues. I think Github issues could be a useful part of managing our project.
+
+**3-12-2019**
+* Spend some time trying to figure out how to build and run the project on Android.
+* Used Android Studio to debug [this issue](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/issues/7). Discovered that the issue is to do with JSON deserialization rather than the web request part. Should be an easy enough fix.
+* Total time spent on those two things was 1-2 hours.
