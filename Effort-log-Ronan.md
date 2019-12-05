@@ -29,6 +29,13 @@
 * Created two Github issues. I think Github issues could be a useful part of managing our project.
 
 **3-12-2019**
-* Spend some time trying to figure out how to build and run the project on Android.
+* Spent some time trying to figure out how to build and run the project on Android.
 * Used Android Studio to debug [this issue](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/issues/7). Discovered that the issue is to do with JSON deserialization rather than the web request part. Should be an easy enough fix.
 * Total time spent on those two things was 1-2 hours.
+
+**5-12-2019**
+* Fixed the deserialization issue mentioned above by switching from using Newtonsoft's Json.NET to Unity's built in JsonUtility class. It didn't work immediately after switching, I had to adjust the WeatherForecast/DataPoint classes slightly.
+* Added radiators. I hadn't created any 3D objects in Unity before, but it wasn't too difficult since I had the objects Dylan made to make up the room prefab as a reference. Can turn these on and off in the same way as opening the doors/windows. Adds heat to the room each update when they're on.
+* Added a ceiling to the house as this was joked about at HP when we did our demo last week. Disabled lighting/shadows so the house isn't so dark with the roof. May need to revise this later.
+* Added basic movement so we can use the simulation properly using our smartphones and our Google cardboards. You just move in the direction your looking when you press the button (which just touches the screen). Tried to implement collision detection on the player so they cant fly through things but this caused some issues (eg. when you press the button to fly through an open door, you move but then the door closes because you clicked)
+* Total time spent on the project today was about 2.5 hours.
