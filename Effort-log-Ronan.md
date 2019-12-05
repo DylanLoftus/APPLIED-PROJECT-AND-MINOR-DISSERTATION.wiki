@@ -38,4 +38,5 @@
 * Added radiators. I hadn't created any 3D objects in Unity before, but it wasn't too difficult since I had the objects Dylan made to make up the room prefab as a reference. Can turn these on and off in the same way as opening the doors/windows. Adds heat to the room each update when they're on.
 * Added a ceiling to the house as this was joked about at HP when we did our demo last week. Disabled lighting/shadows so the house isn't so dark with the roof. May need to revise this later.
 * Added basic movement so we can use the simulation properly using our smartphones and our Google cardboards. You just move in the direction your looking when you press the button (which just touches the screen). Tried to implement collision detection on the player so they cant fly through things but this caused some issues (eg. when you press the button to fly through an open door, you move but then the door closes because you clicked)
+* Fixed NaN value in Athenry data set 10, in the repo files and on mLab (took very little time to do this)
 * Total time spent on the project today was about 2.5 hours.
