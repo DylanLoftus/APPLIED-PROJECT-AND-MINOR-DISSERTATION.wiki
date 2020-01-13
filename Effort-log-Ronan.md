@@ -40,3 +40,6 @@
 * Added basic movement so we can use the simulation properly using our smartphones and our Google cardboards. You just move in the direction your looking when you press the button (which just touches the screen). Tried to implement collision detection on the player so they cant fly through things but this caused some issues (eg. when you press the button to fly through an open door, you move but then the door closes because you clicked)
 * Fixed NaN value in Athenry data set 10, in the repo files and on mLab (took very little time to do this)
 * Total time spent on the project today was about 2.5 hours.
+
+**13-01-2020**
+* Spend about an hour following [this](https://youtu.be/kWhOMJMihC0) tutorial to create a basic minimap for the simulation. The goal is to show the user the full status of the house (room temps, doors being opened/closed, etc) at all times. There's still more work to be done here, such as rotating the minimap as the player turns, showing actual temperature values on the minimap, and making it look nicer.
