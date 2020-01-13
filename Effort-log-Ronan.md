@@ -42,4 +42,4 @@
 * Total time spent on the project today was about 2.5 hours.
 
 **13-01-2020**
-* Spend about an hour following [this](https://youtu.be/kWhOMJMihC0) tutorial to create a basic minimap for the simulation. The goal is to show the user the full status of the house (room temps, doors being opened/closed, etc) at all times. There's still more work to be done here, such as rotating the minimap as the player turns, showing actual temperature values on the minimap, and making it look nicer.
+* Spent about an hour following [this](https://youtu.be/kWhOMJMihC0) tutorial to create a basic minimap for the simulation. The goal is to show the user the full status of the house (room temps, doors being opened/closed, etc) at all times. There's still more work to be done here, such as rotating the minimap as the player turns, showing actual temperature values on the minimap, and making it look nicer.
