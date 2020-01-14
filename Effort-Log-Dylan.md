@@ -24,5 +24,20 @@ Player was able to move through doors.
 
 Since the Door gameObject was 2D and the Character Controller (Player) was 3D there were some collision issues. I tried adding box colliders and rigid bodies to both gameObjects but this didn't seem to fix the problem. I went with a temporary fix for now by adding an invisible 3D cube object with a rigid body and collider attached which the player can collide with. If the player opens the door the cube object's active state is set to "False" which removes the collisions too allowing the player to move through the doorway.
 
+### 14-12-2020
+Today the goal was to get the mini map orientated correctly. Get each rooms individual temperature displayed on the mini map. Have the player's location displayed on the mini map. Show windows/doors opening/closing on the mini map. Show radiators being turned on.
+
+### Problem encountered
+* Player mini map symbol being displayed on player view camera.
+* Room data not being displayed on the mini map.
+* Doors not being shown opening/closing on mini map.
+
+### How I solved the problem
+* The first way I went to solve this problem was to put the player mini map symbol on a separate layer called 'minimap' that could only be seen by the mini map camera. I then unpicked the 'minimap' layer in the culling mask setting of the player view camera effectively making it invisible to the player. This led me to my second problem.
+
+* As all the rooms were also on the 'minimap' layer (so that they would be displayed on the minimap) and I had just removed the 'minimap' layer from the player's view all of the rooms appeared to have disappeared. I thought a way around this was to make a duplicate room object inside of the room prefab and have that act as a room object specifically for the mini map. It was only then that I realised that the data for this new duplicate room that I had made temperatures were not being affected (they were stuck at 18 degrees). To overcome this problem I reverted back to the previous way the mini map had been setup and put the player mini map icon above the house so that it would never come into view from the player's perspective but could be seen by the mini map camera.
+
+* As the doors are 2D objects they cannot be seen by the mini map camera. To fix this problem a new door sprite object will have to be added specifically fro the mini map.
+
 
 
