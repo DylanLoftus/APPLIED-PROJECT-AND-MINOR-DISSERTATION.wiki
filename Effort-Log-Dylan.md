@@ -24,7 +24,7 @@ Player was able to move through doors.
 
 Since the Door gameObject was 2D and the Character Controller (Player) was 3D there were some collision issues. I tried adding box colliders and rigid bodies to both gameObjects but this didn't seem to fix the problem. I went with a temporary fix for now by adding an invisible 3D cube object with a rigid body and collider attached which the player can collide with. If the player opens the door the cube object's active state is set to "False" which removes the collisions too allowing the player to move through the doorway.
 
-### 14-12-2020
+### 14-1-2020
 Today the goal was to get the mini map orientated correctly. Get each rooms individual temperature displayed on the mini map. Have the player's location displayed on the mini map. Show windows/doors opening/closing on the mini map. Show radiators being turned on.
 
 ### Problem encountered
