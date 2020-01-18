@@ -43,3 +43,11 @@
 
 **13-01-2020**
 * Spent about an hour following [this](https://youtu.be/kWhOMJMihC0) tutorial to create a basic minimap for the simulation. The goal is to show the user the full status of the house (room temps, doors being opened/closed, etc) at all times. There's still more work to be done here, such as rotating the minimap as the player turns, showing actual temperature values on the minimap, and making it look nicer.
+
+**15-01-2020**
+* Took some time today, approximately 1-2 hours, to plan out how the real life IoT temperature sensor streaming could work. Wrote out some reasons for why I think gRPC could be a useful framework for this. Wrote out a rough draft of the service definition (.proto file).
+* Thought about how making the connection from the unity simulation on a PC or the Oculus quest for example to the sensor on the Raspberry Pi may be troublesome.
+
+**16-01-2020**
+* Spent some time, perhaps 1-2 hours again, making improvements to how the door, radiator, and window left click action works. Also increased the ranges that the player can interact with these objects.
+* Fixed other small bugs and inconsistencies related to doors/windows/radiators. 
