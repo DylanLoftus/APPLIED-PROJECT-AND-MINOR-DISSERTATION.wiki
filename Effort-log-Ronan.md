@@ -50,4 +50,7 @@
 
 **16-01-2020**
 * Spent some time, perhaps 1-2 hours again, making improvements to how the door, radiator, and window left click action works. Also increased the ranges that the player can interact with these objects.
-* Fixed other small bugs and inconsistencies related to doors/windows/radiators. 
+* Fixed other small bugs and inconsistencies related to doors/windows/radiators.
+
+**28-01-2020**
+* Tried for about an hour and a half to get an IoT, Raspberry Pi fit out with various sensors from the college, up and running. Can't seem to get past the boot screen, seems like the installation of Windows 10 IoT that's already installed on it may be corrupted? May have to get permission to wipe it and reinstall to get it working.
