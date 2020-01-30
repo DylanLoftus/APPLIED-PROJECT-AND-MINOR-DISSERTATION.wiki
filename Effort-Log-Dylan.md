@@ -56,6 +56,9 @@ Today my focus was to get the project deployed and running on the Oculus Quest.
 
 Overall to get the SDK and implement the correct prefabs and with all the troubleshooting it took roughly 2 hours.
 
+### 30-01-2020
+
+Today the focus was to make the rooms more modular so that the user could add more rooms on the fly. To start this I spent around an hour creating rooms that are modular and a hallway that can be connected to these rooms. No problems were encountered with implementing these GameObjects.
 
 
 
