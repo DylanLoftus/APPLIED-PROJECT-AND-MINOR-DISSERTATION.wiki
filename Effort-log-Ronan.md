@@ -57,5 +57,5 @@
 
 **30-01-2020**
 * Spent about 1.5 to 2 hours adding more UI to the game which shows the player what the timestamp of the current weather they're experiencing is, and a progress bar to show how far along in the simulation they are.
-* Ran into issues using TextMeshPro, where the style of the text I was working on seemed to effect the style of the text in all the other area in the game where TextMeshPro was used. Eventually figured it out (by creating separate preset files).
-* Ran into even more issues with git, as Dylan happened to be working on the modular rooms part of the project at the same time. Struggled to fix conflicts in the SampleScene.unity file. Also, I think I forgot to save unity after making the progress slider so I had to redo that from scratch. Overall ran into a lot of issues today just trying to do something fairly starighforward.
+* Ran into issues using TextMeshPro, where the style of the text I was working on seemed to effect the style of the text in all the other areas in the game where TextMeshPro was used. Eventually figured it out (by creating separate preset files).
+* Ran into even more issues with git, as Dylan happened to be working on the modular rooms part of the project at the same time. Struggled to fix conflicts in the SampleScene.unity file. Also, I think I forgot to save unity after making the progress slider so I had to redo that from scratch. Overall ran into a lot of issues today just trying to do something fairly straightforward.
