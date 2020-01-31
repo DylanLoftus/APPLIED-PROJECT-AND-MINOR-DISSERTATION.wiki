@@ -60,5 +60,24 @@ Overall to get the SDK and implement the correct prefabs and with all the troubl
 
 Today the focus was to make the rooms more modular so that the user could add more rooms on the fly. To start this I spent around an hour creating rooms that are modular and a hallway that can be connected to these rooms. No problems were encountered with implementing these GameObjects.
 
+### 31-01-2020
+
+Today the focus was to add the rooms that I made yesterday on the fly through the code as opposed to hard coding the rooms in. I did this using a for loop and a multiplier.
+
+### Problems encountered
+
+* Hallway walls being active/inactive when they shouldn't be.
+* Hallway that player was stood in seemed to vanish.
+
+### How I solved the problems
+
+* It took me a while to realize that when creating 5 rooms in an instant that some of the hallways would have no end walls to them as they are in the middle of the house so I had to set both end walls active state to "false" to fix this problem.
+
+* In order for the simulation to know which hallway to attach rooms to I was setting the "currentHallway's" position as the "newHallways" position so instead of the hallway actually vanishing it was just being moved to where the next hallway was being instantiated.
+
+
+
+
+
 
 
