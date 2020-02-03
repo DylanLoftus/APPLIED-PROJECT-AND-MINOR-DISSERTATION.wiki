@@ -59,3 +59,12 @@
 * Spent about 1.5 to 2 hours adding more UI to the game which shows the player what the timestamp of the current weather they're experiencing is, and a progress bar to show how far along in the simulation they are.
 * Ran into issues using TextMeshPro, where the style of the text I was working on seemed to effect the style of the text in all the other areas in the game where TextMeshPro was used. Eventually figured it out (by creating separate preset files).
 * Ran into even more issues with git, as Dylan happened to be working on the modular rooms part of the project at the same time. Struggled to fix conflicts in the SampleScene.unity file. Also, I think I forgot to save unity after making the progress slider so I had to redo that from scratch. Overall ran into a lot of issues today just trying to do something fairly straightforward.
+
+**3-02-2020**
+* Spent about 2-3 hours today working on the UI for the game. Added text overlay to show the outside temperature, which didn't take long at all having done the other UI text already.
+* Started working on a way for the user to choose the weather data set to use going into the simulation.
+  * Started by adding another resource to the REST API, *GET /historical*, which retrieves a list of all the available historical data sets in the database.
+  * The idea is that these can be pulled from the server at the start of the simulation, and the user can pick one (eg. user picks **athenry** data set **12**, because they want the simulation to start on **13-nov-2012 17:00**. In the associated script, the link from that **WeatherHistoryListing** is used to load the weather data (**https://ronanstuff.strangled.net:53269/Ronan-H/weather-api/1.0.0/historical/athenry/12**).
+  * Creating a "meta" resource that picks pieces of information from a data set to describe it to the user avoids the alternative of having to send the user all the data form every single data set (which could be huge)
+  * This endpoint improves the "RESTfulness" of the API by making use of discoverability and HATEOAS
+  * Today, I updated the OpenAPI spec and implemented the get_historical method on the Flask server to provide a listing of weather data sets. The next step is to create the UI in Unity to allow the user to choose a data set.
