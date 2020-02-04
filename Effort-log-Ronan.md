@@ -68,3 +68,8 @@
   * Creating a "meta" resource that picks pieces of information from a data set to describe it to the user avoids the alternative of having to send the user all the data form every single data set (which could be huge)
   * This endpoint improves the "RESTfulness" of the API by making use of discoverability and HATEOAS
   * Today, I updated the OpenAPI spec and implemented the get_historical method on the Flask server to provide a listing of weather data sets. The next step is to create the UI in Unity to allow the user to choose a data set.
+
+**4-02-2020**
+* Spent a few hours today adding the weather selection scene, as mentioned above.
+* Did this using UI elements including ScrollView, ContentSizeFitter and VerticalLayoutGroup. Took a very long time to get the list of button options to display the way I wanted them to (although they still don't look great). It was mainly the fact that the UI content was dynamically added based on content from the Flask server that made it so problematic.
+* After a few hours of tinkering though, the user can now choose from a list of weather data sets (based on their description: area, starting timestamp, length, etc), and the data set gets loaded into the simulation.
