@@ -73,3 +73,6 @@
 * Spent a few hours today adding the weather selection scene, as mentioned above.
 * Did this using UI elements including ScrollView, ContentSizeFitter and VerticalLayoutGroup. Took a very long time to get the list of button options to display the way I wanted them to (although they still don't look great). It was mainly the fact that the UI content was dynamically added based on content from the Flask server that made it so problematic.
 * After a few hours of tinkering though, the user can now choose from a list of weather data sets (based on their description: area, starting timestamp, length, etc), and the data set gets loaded into the simulation.
+
+**9-02-2020**
+* Created an abstract class for Door, Window, and Radiator scripts, which had common code for player interactions. This was my first time making use of inheritance and abstract classes in C#, but it's very similar to Java so it only took about 20 minutes to refactor the code.
