@@ -75,6 +75,24 @@ Today the focus was to add the rooms that I made yesterday on the fly through th
 
 * In order for the simulation to know which hallway to attach rooms to I was setting the "currentHallway's" position as the "newHallways" position so instead of the hallway actually vanishing it was just being moved to where the next hallway was being instantiated.
 
+### 11-02-2020
+
+Today the focus was to get input from the Oculus Quest and also to have the user be in control of creating rooms dynamically. This took around 3 hours.
+
+### Problems encountered
+
+* Loss of Oculus Quest controllers in game and no functionality.
+* Hallways being created with walls not being destroyed.
+* Rooms being instantiated on top of each other.
+
+### How I solved the problems
+
+* While reading the OVRInput documentation I noticed that you needed to have an instance of OVRManager somewhere in your scene. I followed the instructions and attached the OVRManager script to our GameManager script. What I didn't know was that the OVRPlayerController already had an OVRManager script attached to it so to fix this problem all I had to do was remove the OVRManager script I had added to our GameManager.
+
+* I noticed that after the first "player-instantiated" hallway was created that every subsequent one after that was just a copy of the first one which had a end wall included in it. To fix this I set each "new" hallway as the current hallway so Unity knew which walls to destroy.
+
+* This issue was very similar to the previous issue. To fix it I set each "new" room as the current room so Unity knew where to put each new room.
+
 
 
 
