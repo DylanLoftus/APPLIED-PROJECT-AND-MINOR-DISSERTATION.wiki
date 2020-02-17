@@ -76,3 +76,8 @@
 
 **9-02-2020**
 * Created an abstract class for Door, Window, and Radiator scripts, which had common code for player interactions. This was my first time making use of inheritance and abstract classes in C#, but it's very similar to Java so it only took about 20 minutes to refactor the code.
+
+**15-02-2020**
+* Spent a couple of hours working on the temperature simulation (particularly equalisation) for Dylan's modular scene. Turned out to be quite intricate: rooms have an adjacency list of rooms, doors have an adjacency list of rooms, and the game manager has a list of all rooms. These all have to be updated on the fly at runtime for the modular scene. This includes the fact that if room A is north of room B, then room B is south of room A (that's two references for one adjacency, not one).
+
+* Eventually ran into a *NullReferenceException* when a room tried to access it's GameManager instance. After a lot of confusion and searching for answers online, it turned out that the Hallway's Room script had been disabled in the scene. After solving this issue, the temperatures in the rooms seem to be simulated and equalise, so at this point most of the work for this has been done.
