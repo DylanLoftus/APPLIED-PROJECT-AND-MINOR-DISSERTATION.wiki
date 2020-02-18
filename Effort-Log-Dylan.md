@@ -93,6 +93,21 @@ Today the focus was to get input from the Oculus Quest and also to have the user
 
 * This issue was very similar to the previous issue. To fix it I set each "new" room as the current room so Unity knew where to put each new room.
 
+### 18-02-2020
+
+Today I locked the minimap's camera rotation. Orientated the temperature display text correctly and uniformly. I also experimented with giving the user an option as to which type of hallway they would want to create.
+
+### Problems encountered
+
+* Minimap camera wasn't stable.
+* Clicking UI buttons locked the cursor.
+
+### How I solved the problems.
+
+* The original way I was going about solving this problem was to lock the camera's rotation with Quaternion.identity and then set it's rotation to turn 90 degrees in an update method. Using this approach I noticed the camera would keep trying to revert to it's original state. I also noticed that the minimap camera was a child of the player GameObject so it's rotation was always relative to the player's rotation. To solve this issue I took the minimap camera object out of the player object and attached a script to it that kept it's position locked to the players position and set the rotation in unity itself for the camera.
+
+* Because the PlayerLook script had a LockCursor() method the click never got a chance to actually hit the buttons that came up on screen. A temporary fix has been implemented that disables the cursor locking feature (for now).
+
 
 
 
