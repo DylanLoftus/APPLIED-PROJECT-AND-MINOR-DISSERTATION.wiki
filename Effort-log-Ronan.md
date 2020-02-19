@@ -87,3 +87,7 @@
 
 * Interestingly, temperatures do not equalise between solid walls in the modular scene. This is because in the SampleScene, which had fixed rooms, all adjacent rooms were connected by a door, so to simplify the code, equalisation between rooms was done by looping over each door and exchanging the heat between the adjacent rooms. If this project as a whole was planned more carefully, the temperature simulation could have been written in a way that allows it to work exactly the same in the modular scene. Now though, the temperature simulation code will have to be rewritten or at least restructured to allow for this feature. I made a github issue about this, as I have done with other bugs and enhancement ideas, to make it easier to keep the project on track.
 
+**19-02-2020**
+* Fixed radiator collision boxes on the modular scene. One of the radiators in each room had a collision box that extended into the room next to it, creating a bug where the player could accidentally turn on the radiator in the adjacent room. Only took a couple of minutes to move the collision box.
+
+* Ended up spending 1-2 hours merging a gitignore kindly provided to us by Ed from DXC with our own gitignore. The reason this took so long was because things got a bit messy while trying to untrack all the newly gitignored files (there weren't too many, actually). I created a new branch to experiment with this and make sure that the project wouldn't break for Dylan whenever he tries to pull these changes. When I was happy enough that everything was OK I merged the branch into master.
