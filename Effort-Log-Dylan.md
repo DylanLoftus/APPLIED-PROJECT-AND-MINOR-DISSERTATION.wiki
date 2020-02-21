@@ -108,6 +108,19 @@ Today I locked the minimap's camera rotation. Orientated the temperature display
 
 * Because the PlayerLook script had a LockCursor() method the click never got a chance to actually hit the buttons that came up on screen. A temporary fix has been implemented that disables the cursor locking feature (for now).
 
+### 21-02-2020
+
+Today I spent around 2-3 hours working on the spawning of rooms/hallways.
+
+### Problems encountered
+
+* Rooms not in the correct position/rotation.
+* User getting prompted to make a hallway each time "space was pressed"
+
+### How I solved the problems.
+
+* Made a spawn point for each room and numbered spawn point and set a rotation depending on which number spawn point we are working with. I noticed though that the rotations are off again if you instantiate another L hallway.
+* Made a "HallwayFull" bool. If the hallway is full (true) prompt the user to make a new hallway otherwise spawn in a new room.
 
 
 
