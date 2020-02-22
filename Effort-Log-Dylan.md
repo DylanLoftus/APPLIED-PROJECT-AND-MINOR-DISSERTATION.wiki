@@ -122,6 +122,16 @@ Today I spent around 2-3 hours working on the spawning of rooms/hallways.
 * Made a spawn point for each room and numbered spawn point and set a rotation depending on which number spawn point we are working with. I noticed though that the rotations are off again if you instantiate another L hallway.
 * Made a "HallwayFull" bool. If the hallway is full (true) prompt the user to make a new hallway otherwise spawn in a new room.
 
+### 22-02-2020
+
+Today I spent around 2 hours making sure that all the rooms and hallways were the correct rotation when they spawned. Also today the focus was to set a limit on the amount of rooms that can be spawned in. The reason for this is to avoid the possibility of hallways/rooms phasing through previously generated hallways/rooms. The code implemented at the moment is very messy for example there is duplicate code where there could just be a method instead. This will be refactored later on.
+
+### How I implemented these features.
+
+* For the room and hallway orientations I set up a counter that incremented every time a L hallway was spawned in. I also set up a switch statement that focused on that counter and if the user wanted to spawn in a subsequent "regular hallway" the rotation would be set for that hallway depending on how many L hallways had been instantiated. I implemented the same code for the rooms (here is where the duplicate code lies and will be replaced with a method).
+
+* For the room limit I set up a counter that incremented every time a room was spawned in. I thought a reasonable amount of rooms would be around the 8 mark. If the user goes to instantiate another hallway AFTER the counter has hit 8 they will be prompted with "Max amount of rooms created.".
+
 
 
 
