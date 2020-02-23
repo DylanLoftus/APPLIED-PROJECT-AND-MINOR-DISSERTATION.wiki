@@ -132,6 +132,10 @@ Today I spent around 2 hours making sure that all the rooms and hallways were th
 
 * For the room limit I set up a counter that incremented every time a room was spawned in. I thought a reasonable amount of rooms would be around the 8 mark. If the user goes to instantiate another hallway AFTER the counter has hit 8 they will be prompted with "Max amount of rooms created.".
 
+### 23-02-2020
+
+Today I spent about an hour refactoring the code in the Instantiator class to get rid of duplicate code and make it easier to read overall. I removed any duplicate code and put it into its own method for use throughout the class. Also today I made it so that OnAwake the cursor is locked. Earlier on in development I made the cursor unlocked so I could click the "HallwayChoice" buttons after the spacebar was pressed. Now the cursor only unlocks when the "HallwayChoice" buttons are present.
+
 
 
 
