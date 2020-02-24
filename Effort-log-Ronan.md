@@ -102,7 +102,7 @@
 * The next step for gamification is to do something with money (eg. radiators cost money to run every hour).
 
 **23-02-2020**
-* Spent a huge amount of time working on the project today, although I made some mistakes using git so some of the work I put in today was essentially wasted.
+* Spent a huge amount of time working on the project today, at least 5 hours, although I made some mistakes using git so some of the work I put in today was essentially wasted.
 
 * Introduced gamification mechanics on a separate branch, purposely several commits behind master since the modular scene on the latest commit on master was a bit messy and I wanted to avoid making things worse. Added money which depletes over time for each radiator the player is using, with radiators cutting off past a certain temperature (shown by them turning yellow), and player comfort, which reflects the temperature of the room they are currently in. This all went smoothly.
 
