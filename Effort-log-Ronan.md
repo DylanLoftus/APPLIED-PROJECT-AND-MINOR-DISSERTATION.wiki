@@ -100,3 +100,14 @@
 * The next step was to add the player's comfort value and money to the UI, and to update these values every simulation step inside the GameManager. Then, I implemented a simple formula to change the player's comfort value to reflect the temperature of the room they're in. Essentially, 18 degrees Celsius is the "optimal" temperature. The further away the temperature the player is experiencing is from this value, the more the player's comfort will decrease over time. The player's comfort value also restores itself back up to 100% if the player is experiencing close to optimal temperatures.
 
 * The next step for gamification is to do something with money (eg. radiators cost money to run every hour).
+
+**23-02-2020**
+* Spent a huge amount of time working on the project today, although I made some mistakes using git so some of the work I put in today was essentially wasted.
+
+* Introduced gamification mechanics on a separate branch, purposely several commits behind master since the modular scene on the latest commit on master was a bit messy and I wanted to avoid making things worse. Added money which depletes over time for each radiator the player is using, radiators cutting off past a certain temperature (shown by them turning yellow), and player comfort, which reflects the temperature of the room they are currently in. This all went smoothly.
+
+* Decided to try to clean up the Instantiator class and fix some of its issues (the Instantiator class is the logic behind the modular scene). After 2 hours of refactoring and bug fixing, it turned out I was one commit behind master, where Dylan had already fixed a lot of the issues I thought still needed fixing. There were far too many merge conflicts to incorporate my changes, so I decided to forget about that branch and just redo any changes that were still relevant past the head commit on master. Learned a very tough lesson about pulling changes before working on a project!
+
+* At this point, Dylan also helped clean up the Instantiator class. Once most of the bugs were fixed and the class refactored, I began re-implemementing the temperature logic on the modular scene. This time I created functions and a separate class for wiring rooms together to keep things tidy.
+
+* Once the temperature logic was working in the modular scene, finally I merged the gamification branch to another branch, fixed the merge conflicts, integrated the new UI elements into the modular scene UI, and merged that branch into master. It was a very frustrating day, mostly because of my own mistakes in using version control, but in the end everything is working and there are significantly more features implemented.
