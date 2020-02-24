@@ -136,6 +136,16 @@ Today I spent around 2 hours making sure that all the rooms and hallways were th
 
 Today I spent about an hour refactoring the code in the Instantiator class to get rid of duplicate code and make it easier to read overall. I removed any duplicate code and put it into its own method for use throughout the class. Also today I made it so that OnAwake the cursor is locked. Earlier on in development I made the cursor unlocked so I could click the "HallwayChoice" buttons after the spacebar was pressed. Now the cursor only unlocks when the "HallwayChoice" buttons are present.
 
+### 24-02-2020
+
+Today I spent about half an hour adding ceilings and lights to all the rooms. I also implemented a day/night cycle to better represent time for the player.
+
+### How I implemented these features.
+
+For the ceilings all I had to do was add another game object and call it "Ceiling". However the colours of the floors would not be visible to the minimap camera. In order to for the minimap camera to be able to see the floor I took the ceiling off of the minimap layer. This allows the player to see the ceiling but not the minimap camera.
+
+For the day/night cycle I renamed the Directional Light in the scene to "Sun", gave it a yellow colour and set it to be up in the sky facing down. I then duplicated the Sun and named it "Moon" and gave it a blueish colour. I set the moon's position to be opposite position of the sun. I then used the RotateAround() method to make both objects rotate around 0,0,0. I also used the LookAt() method to make both lights look at 0,0,0 at all times too. I then messed around with rotation speeds and starting angle to get the timing to be correct with the time of the day featured in the UI.
+
 
 
 
