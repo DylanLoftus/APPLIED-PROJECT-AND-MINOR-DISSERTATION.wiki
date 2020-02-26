@@ -170,6 +170,10 @@ All I had to do then was figure out how many degrees the sun and moon would have
 
 The skybox was a bit trickier actually. I got a skydome from the asset store that had an offset variable attached to it. 0 represented peak daytime and 0.5 represented peak night time (1 day, 1.5 night and so on). I thought the best way to go about setting this offset would be to go about it the same way as I did the sun and moon's rotation but divide the value I get by 100 to give me a value low enough to work with the offset. It's not perfect but it should do the job as the focus really is on how the temperature works.
 
+### 26-02-2020
+
+Today I spent about 20 minutes changing the way the minimap follows the player. Previously after about 2 minutes of playtime the camera would start to glitch out drastically and it really was an eyesore. I followed a tutorial on smooth camera follow and found out that it is actually better to use a LateUpdate() method rather than an Update() method as the player will have already done the movement before the camera goes to follow them.
+
 
 
 
