@@ -146,6 +146,31 @@ For the ceilings all I had to do was add another game object and call it "Ceilin
 
 For the day/night cycle I renamed the Directional Light in the scene to "Sun", gave it a yellow colour and set it to be up in the sky facing down. I then duplicated the Sun and named it "Moon" and gave it a blueish colour. I set the moon's position to be opposite position of the sun. I then used the RotateAround() method to make both objects rotate around 0,0,0. I also used the LookAt() method to make both lights look at 0,0,0 at all times too. I then messed around with rotation speeds and starting angle to get the timing to be correct with the time of the day featured in the UI.
 
+### 25-02-2020
+
+Yesterday I implemented a day/night cycle feature. I noticed a problem with this day/night feature though. Not only was the sun and moon's positions hard coded to the default data-set's starting time but also the skybox I had implemented was not changing as the day progressed the sky looked like it was daytime all of the time even if it was midnight. Today I spent 4 hours working on getting the sun and moon's starting positions to match any given data-set's start time and also fix the skybox issues.
+
+### How I implemented these features.
+
+#### Sun Moon Rotation
+
+For the sun moon rotation I figured the best way to go about setting their respective starting positions was to get the data-set's initial timestamp.
+
+![](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/blob/master/Images/getTimeStamp.png)
+
+Then after that I wrote up an algorithm that would break up 360 degrees into hour segments and multiply one broken up segment by the timestamp to get the sun and moon's initial position. I also implemented a WaitForSeconds() to wait 2 seconds to make sure the simulation has enough time to get that timestamp as opposed to just setting it to NaN.
+
+![](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/blob/master/Images/settingInitialRotation.png)
+
+All I had to do then was figure out how many degrees the sun and moon would have to rotate for each hour and found out that it was 15 degrees which I put into the variable "totalRotation".
+
+![](https://github.com/DylanLoftus/APPLIED-PROJECT-AND-MINOR-DISSERTATION/blob/master/Images/sunMoonRotation.png)
+
+#### Skybox
+
+The skybox was a bit trickier actually. I got a skydome from the asset store that had an offset variable attached to it. 0 represented peak daytime and 0.5 represented peak night time (1 day, 1.5 night and so on). I thought the best way to go about setting this offset would be to go about it the same way as I did the sun and moon's rotation but divide the value I get by 100 to give me a value low enough to work with the offset. It's not perfect but it should do the job as the focus really is on how the temperature works.
+
+
 
 
 
