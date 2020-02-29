@@ -115,4 +115,4 @@
 **29-02-2020**
 * Spent about an hour and a half making the simulation run in real time, instead of updating every second. This involved moving the game logic loop into the Update method, so it's runs every frame. Any method that did things based on one second of time (e.g. player comfort update, temperature exchange, etc) needed to take into account how much time had passed since the last update (*Time.deltaTime*), but for the most part it just involved multiplying something by that number, making sure the time unit is correct (minutes/seconds/hours).
 
-* Spent another 1-2 hours doing a few different jobs. Tried to stop the light and shadows from rending on the minimap using culling masks but I cuoldn't figure out how to do it right.
+* Spent another 1-2 hours doing a few different jobs: splitting up the weather data sets so that each data set starts at 9am, reworked player comfort, and tried to stop the light and shadows from rending on the minimap using culling masks but I cuoldn't figure out how to do it right.
