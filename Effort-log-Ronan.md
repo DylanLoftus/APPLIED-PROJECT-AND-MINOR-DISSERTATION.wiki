@@ -119,3 +119,6 @@
 
 **05-03-2020**
 * Spent about half an hour making it so that radiators have to warm up when they're switched on, and cool down when they're switched off. Moved some of the radiator logic from the GameManager script to the Room and Radiator scripts, which I think is better.
+
+**11-03-2020**
+* Spent somewhere between half an hour to an hour adjusting the materials and lighting used to make the house look less reflective, but still be well lit. I think it looks better now.
