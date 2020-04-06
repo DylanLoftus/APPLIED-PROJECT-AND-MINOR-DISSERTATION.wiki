@@ -122,3 +122,7 @@
 
 **11-03-2020**
 * Spent somewhere between half an hour to an hour adjusting the materials and lighting used to make the house look less reflective, but still be well lit. I think it looks better now.
+
+**06-04-2020**
+* Spent about an hour and a half making it so that rooms and hallways reset when they've been cloned. This was slightly trickier than I thought it would be, because various things in the room need to be reset in different ways (e.g. deactivate window, rotate window to 0, deactivate radiator, etc), and there was some trouble in the order that Unity does things. Switching *Start()* to *Awake()* in some scripts like Room fixed the issue, though.
+* Also normalized the player movement, so that the player doesn't move faster when moving diagonally, which feels unnatural. A lot of the remaining work we do on the project will probably be things like this, as we polish it up for its due date in just a few days time.
