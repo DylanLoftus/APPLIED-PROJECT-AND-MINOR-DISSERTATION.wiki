@@ -174,6 +174,12 @@ The skybox was a bit trickier actually. I got a skydome from the asset store tha
 
 Today I spent about 20 minutes changing the way the minimap follows the player. Previously after about 2 minutes of playtime the camera would start to glitch out drastically and it really was an eyesore. I followed a tutorial on smooth camera follow and found out that it is actually better to use a LateUpdate() method rather than an Update() method as the player will have already done the movement before the camera goes to follow them.
 
+### 08-04-2020
+
+Today I spent about 20 minutes polishing the way the user see's certain elements of the simulation. Up until now the player was able to look out of a window up to the sky and see the text representation of temperature of each room (as shown on the minimap). The user should not be able to see these values from their camera these values should only be visible on the minimap.
+
+To fix this I created a new culling mask layer called "PlayerNotSee" and put the text objects on that layer. I then updated the minimap's culling mask to see the "PlayerNotSee" layer. I then updated the player's first person camera's culling mask to not see any objects on the "PlayerNotSee" layer.
+
 
 
 
