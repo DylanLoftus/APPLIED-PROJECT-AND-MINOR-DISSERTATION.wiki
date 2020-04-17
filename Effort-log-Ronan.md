@@ -127,6 +127,12 @@
 * Spent about an hour and a half making it so that rooms and hallways reset when they've been cloned. This was slightly trickier than I thought it would be, because various things in the room need to be reset in different ways (e.g. deactivate window, rotate window to 0, deactivate radiator, etc), and there was some trouble in the order that Unity does things. Switching *Start()* to *Awake()* in some scripts like Room fixed the issue, though.
 * Also normalized the player movement, so that the player doesn't move faster when moving diagonally, which feels unnatural. A lot of the remaining work we do on the project will probably be things like this, as we polish it up for its due date in just a few days time.
 
-**08-08-2020**
+**08-04-2020**
 * Spent about half an hour on another branch separating out the layers so that the player can't see text that's supposed to only render on the minimap.
 * Started adjusting the L hallway so that the models don't overlap. As I was doing this, I noticed that Dylan also fixed the above issue in more or less the same way on master. We've agreed to discuss what we're going to work on in the future and also just not work on the project at the same time from now on, to avoid doing this again.
+
+**17-04-2020**
+* Spent a few hours working on the project today.
+* Redid some of the work mentioned above, moving and scaling some of the walls and ceilings so that they don't overlap. Also replaced some walls made up of multiple parts with a single part. Walls broken up like this were left over from the old placements of the side rooms off of the L hallways.
+* Experimented with the lighting, and lightmaps. I adjusted the spotlights in the rooms and baked their light, which looks better and I think should make the game run more efficiently. The light is also spread out a lot better, and the dark patches in the house are looking nice and bright now. I also made sure that the light from the sun still runs in realtime, so that the lighting levels change throughout the day, and the light can move and shine through the windows at different angles.
+* Figured out that the reason the ceilings in the rooms were tinted blue and seemed to oddly change with the day/night cycle. It's because the blue moonlight was shining up through the floor and onto the ceilings. Just disabled the moon light for now.
